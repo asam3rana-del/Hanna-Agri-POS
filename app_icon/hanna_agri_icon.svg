@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Hanna Agri POS icon" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.75">
+      <stop offset="0" stop-color="#8DB43A"/>
+      <stop offset="0.6" stop-color="#3F6414"/>
+      <stop offset="1" stop-color="#142206"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBE7A6"/><stop offset="0.45" stop-color="#E1B45A"/>
+      <stop offset="0.75" stop-color="#B98632"/><stop offset="1" stop-color="#F3D58C"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCEBB3"/><stop offset="0.5" stop-color="#DDAE52"/><stop offset="1" stop-color="#A9772A"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#CFE8A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- patli gold ring -->
+  <circle cx="256" cy="256" r="222" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <!-- gold H sutoon -->
+  <g transform="translate(0 6)" opacity="0.38"><rect x="136" y="124" width="60" height="264" rx="30" fill="#000"/><rect x="316" y="124" width="60" height="264" rx="30" fill="#000"/></g>
+  <rect x="136" y="124" width="60" height="264" rx="30" fill="url(#goldV)"/><rect x="316" y="124" width="60" height="264" rx="30" fill="url(#goldV)"/>
+  <!-- beech mein ugta pauda -->
+  <g transform="translate(0 6)" opacity="0.38"><rect x="249" y="236" width="14" height="104" rx="7" fill="#000"/><path d="M256 288 C216 288 202 254 205 214 C242 217 259 244 256 288 Z M256 254 C254 206 274 180 307 174 C311 220 292 252 256 254 Z" fill="#000"/></g>
+  <rect x="249" y="236" width="14" height="104" rx="7" fill="url(#leaf)"/><path d="M256 288 C216 288 202 254 205 214 C242 217 259 244 256 288 Z M256 254 C254 206 274 180 307 174 C311 220 292 252 256 254 Z" fill="url(#leaf)"/>
+</svg>
